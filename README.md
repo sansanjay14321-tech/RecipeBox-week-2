@@ -1,17 +1,86 @@
-# React + Vite
+RecipeBox 🍽️
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+RecipeBox is a simple and user-friendly recipe website built using React.js. It allows users to explore recipes, search for dishes, filter recipes by category, and save their favourite recipes.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Week 1 – Recipe Display
 
-## React Compiler
+- Display recipe cards.
+- Show recipe images and names.
+- Display cooking time and ingredients.
+- Responsive recipe grid layout.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Week 2 – Search, Filters & Favourites
 
-## Expanding the Oxlint configuration
+- Search recipes by name.
+- Filter recipes by category.
+- Add and remove favourite recipes.
+- View only favourite recipes.
+- Display a "No recipes found!" message when there are no matching results.
+- Combine search, category, and favourite filters.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-# RecipeBox-week-1
+🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+📂 Project Structure
+
+recipebox/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── RecipeCard.jsx
+│   │   └── IngredientList.jsx
+│   ├── data/
+│   │   └── recipes.js
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+
+▶️ How to Run the Project
+
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Install dependencies:
+
+npm install
+
+4. Start the development server:
+
+npm run dev
+
+5. Open the local URL shown in the terminal.
+
+🎯 Learning Outcomes
+
+- Understanding React components.
+- Using the "useState" hook.
+- Handling user events.
+- Using JavaScript array methods such as "map()" and "filter()".
+- Implementing search and filtering functionality.
+- Managing favourite recipes through React state.
+
+👨‍💻 Project Status
+
+- Week 1: Completed
+- Week 2: Completed
+
+📌 Future Improvements
+
+- Add more recipes.
+- Add recipe details pages.
+- Save favourites after refreshing the page.
+- Improve the user interface.
+
+---
+
+RecipeBox – Discover, Explore & Enjoy Recipes! 🍕

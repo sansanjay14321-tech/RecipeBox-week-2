@@ -1,6 +1,10 @@
 import IngredientList from "./IngredientList";
 
-function RecipeCard({ recipe }) {
+function RecipeCard({
+  recipe,
+  isFavourite,
+  onToggleFavourite
+}) {
   return (
     <div className="recipe-card">
 
@@ -11,18 +15,28 @@ function RecipeCard({ recipe }) {
 
       <div className="card-content">
 
+        <button
+          className="heart-button"
+          onClick={() => onToggleFavourite(recipe.id)}
+        >
+          {isFavourite ? "❤️" : "🤍"}
+        </button>
+
         <h2>{recipe.name}</h2>
 
         <span className="category">
           {recipe.category}
         </span>
 
-        <p>⏱️ Cooking Time: {recipe.time} minutes</p>
+        <p>
+          ⏱ Cooking Time: {recipe.time} minutes
+        </p>
 
-        <IngredientList ingredients={recipe.ingredients} />
+        <IngredientList
+          ingredients={recipe.ingredients}
+        />
 
       </div>
-
     </div>
   );
 }
